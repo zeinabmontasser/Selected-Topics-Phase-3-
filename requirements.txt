@@ -4,3 +4,4 @@ numpy
 opencv-python-headless
 pydicom
 h5py
+pillow
