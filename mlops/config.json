@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "image_size": 224,
+  "split": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1,
+    "stratified": true,
+    "n_images": 20000
+  },
+  "quality_fix": {
+    "dark_mean": 70,
+    "bright_mean": 185,
+    "low_range": 150,
+    "robust_z": 3.0,
+    "max_rounds": 2,
+    "sharpness_ref": [
+      5.280187919555416,
+      0.5760308581588183
+    ],
+    "noise_ref": [
+      1.096764307161409,
+      0.20781050525100608
+    ]
+  },
+  "selection_rule": "validation macro F1 (3 decimals), ties broken by validation AUPRC",
+  "threshold_rule": "maximize validation macro F1",
+  "pipelines": {
+    "A": {
+      "features": [
+        "hog",
+        "lbp",
+        "intensity",
+        "glcm"
+      ],
+      "classifier": "HistGradientBoosting (max_leaf_nodes=63)",
+      "class_weight": "balanced",
+      "input": "quality-fixed image"
+    },
+    "B": {
+      "network": "Mini-DenseNet",
+      "input": "quality-fixed image",
+      "epochs": 30,
+      "patience": 5,
+      "lr": 0.001,
+      "loss": "class-weighted BCE",
+      "early_stopping": "val AUPRC",
+      "networks_compared": [
+        "Basic CNN",
+        "VGG-style CNN",
+        "Mini-DenseNet"
+      ]
+    },
+    "C": {
+      "backbone": "ResNet-50 (ImageNet)",
+      "input": "quality-fixed image",
+      "stage1": {
+        "epochs": 15,
+        "lr": 0.001
+      },
+      "stage2": {
+        "epochs": 20,
+        "lr": 1e-05,
+        "unfrozen_layers": "conv5_* (batch norm stays frozen)"
+      }
+    },
+    "baseline": {
+      "paper": "Usman et al. 2025, Algorithms 18(2):82",
+      "model": "Usman et al. frozen ResNet-50 (+ augmentation)",
+      "input": "raw resized",
+      "lr": 0.001,
+      "class_weights": null
+    }
+  },
+  "test_evaluation": {
+    "bootstrap": 1000,
+    "paired_test": "McNemar"
+  }
+}

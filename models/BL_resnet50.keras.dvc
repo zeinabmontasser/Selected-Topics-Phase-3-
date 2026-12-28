@@ -1,0 +1,5 @@
+outs:
+- md5: 6df185cb98ce1ab2a006219da0fc900b
+  size: 97126844
+  hash: md5
+  path: BL_resnet50.keras

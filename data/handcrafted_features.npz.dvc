@@ -1,0 +1,5 @@
+outs:
+- md5: 77f18a409aac04be504beeb1757f0748
+  size: 166880988
+  hash: md5
+  path: handcrafted_features.npz

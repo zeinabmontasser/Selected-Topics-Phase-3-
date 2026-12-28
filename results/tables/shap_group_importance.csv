@@ -1,0 +1,31 @@
+,mean |SHAP|
+Edges: centre of the image,0.5759533704865868
+Coarse texture: whole image,0.30687695133200393
+Edges: lower centre,0.1198669174081291
+Edges: upper centre,0.11253684556862543
+Edges: middle right,0.10444385106560784
+Edges: middle left,0.08855641123749704
+Fine texture: lower left,0.08332959260049594
+Edges: lower right,0.07809906324394368
+Edges: lower left,0.07083076871873607
+Fine texture: lower right,0.06569692354928061
+Edges: upper right,0.05219630490626294
+Edges: upper left,0.051955879493459825
+Fine texture: whole image,0.03873359428684674
+Dark pixels: whole image,0.0367427298229304
+Fine texture: upper left,0.03615507974097447
+Mid-gray pixels: upper left,0.030589024229430075
+Fine texture: upper right,0.029836458768239153
+Dark pixels: lower left,0.026427599860723395
+Dark pixels: upper left,0.019446977535278766
+Mid-gray pixels: upper right,0.017563293804676708
+Mid-gray pixels: lower left,0.01536574928083267
+Bright pixels: whole image,0.014297144961223928
+Mid-gray pixels: whole image,0.00785509480462282
+Bright pixels: upper left,0.007686153893688403
+Bright pixels: upper right,0.005491779527624777
+Dark pixels: lower right,0.005289788887578351
+Bright pixels: lower right,0.004988714827108977
+Dark pixels: upper right,0.004905998728057492
+Bright pixels: lower left,0.004311495854238446
+Mid-gray pixels: lower right,0.001325123838822732

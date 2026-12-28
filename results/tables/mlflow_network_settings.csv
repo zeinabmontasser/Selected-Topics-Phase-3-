@@ -1,0 +1,10 @@
+,Usman et al. CNN from scratch,Usman et al. frozen ResNet-50 (+ augmentation),Basic CNN,VGG-style CNN,Mini-DenseNet,"ResNet-50, Stage 1 (frozen)","ResNet-50, Stage 2 (last block fine-tuned)"
+input,raw,raw,fixed,fixed,fixed,fixed,fixed
+parameters,12937985,24112513,109985,1207585,581201,23589761,23589761
+trainable parameters,-,-,-,-,-,2049,14955521
+pretrained,False,True,False,False,False,True,True
+learning rate,0.0001,0.001,0.001,0.001,0.001,0.001,1e-05
+class weights,None,None,"{0: 0.6453694740238787, 1: 2.2197558268590454}","{0: 0.6453694740238787, 1: 2.2197558268590454}","{0: 0.6453694740238787, 1: 2.2197558268590454}","{0: 0.6453694740238787, 1: 2.2197558268590454}","{0: 0.6453694740238787, 1: 2.2197558268590454}"
+early stopping on,val_loss,val_loss,val_auprc,val_auprc,val_auprc,val_auprc,val_auprc
+patience,5,5,5,5,5,4,5
+max epochs,30,30,30,30,30,15,20

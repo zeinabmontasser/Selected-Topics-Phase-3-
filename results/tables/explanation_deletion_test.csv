@@ -1,0 +1,5 @@
+model,n (TP),"logit drop, Grad-CAM region","logit drop, control region","flipped to negative, Grad-CAM","flipped to negative, control",Wilcoxon p (Grad-CAM > control)
+B. Mini-DenseNet from scratch (Grad-CAM),314,"0.39 [0.34, 0.45]","0.20 [0.15, 0.25]",0.12738853503184713,0.10191082802547771,1.415459752305615e-09
+"C. ResNet-50 Stage 1, frozen (Grad-CAM)",318,"0.58 [0.52, 0.65]","0.05 [-0.01, 0.11]",0.15723270440251572,0.05660377358490566,1.612918275120163e-33
+"C. ResNet-50 Stage 2, fine-tuned (Grad-CAM)",330,"1.21 [1.14, 1.29]","0.66 [0.58, 0.74]",0.3151515151515151,0.1,8.292122451294373e-36
+Baseline frozen ResNet-50 (Grad-CAM),272,"0.67 [0.61, 0.72]","0.23 [0.17, 0.28]",0.2647058823529412,0.05514705882352941,7.360806754559116e-34

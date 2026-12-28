@@ -1,0 +1,8 @@
+comparison,n,median difference,Wilcoxon p
+"C. ResNet-50 Stage 2, fine-tuned (Grad-CAM) vs C. ResNet-50 Stage 1, frozen (Grad-CAM)",451,0.08882150053977966,7.096971911949629e-69
+"C. ResNet-50 Stage 1, frozen (Grad-CAM) vs Baseline frozen ResNet-50 (Grad-CAM)",451,-0.006886696442961693,3.1653789254063475e-05
+"C. ResNet-50 Stage 2, fine-tuned (Grad-CAM) vs B. Mini-DenseNet from scratch (Grad-CAM)",451,0.07361634075641632,3.3467140462382333e-47
+"C. ResNet-50 Stage 2, fine-tuned (Grad-CAM) vs Baseline frozen ResNet-50 (Grad-CAM)",451,0.07010380551218987,1.0324225251904736e-47
+B. Mini-DenseNet from scratch (Grad-CAM) vs Baseline frozen ResNet-50 (Grad-CAM),451,0.0,0.7617997511081054
+"C. ResNet-50 Stage 2, fine-tuned (Grad-CAM) vs A. Classical (SHAP map)",450,0.027727439999580383,8.489784334056631e-16
+B. Mini-DenseNet from scratch (Grad-CAM) vs A. Classical (SHAP map),450,-0.039830103516578674,1.7834794635550852e-25

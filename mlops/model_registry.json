@@ -1,0 +1,179 @@
+{
+  "models": [
+    {
+      "version": "BL-6571ddbf4c7e",
+      "key": "BL",
+      "name": "Baseline [14]: Usman et al. frozen ResNet-50 (+ augmentation)",
+      "pipeline": "Baseline (Usman et al. 2025)",
+      "stage": "baseline",
+      "artifact": "BL_resnet50.keras",
+      "sha256": "6571ddbf4c7e16d9c16c5c06580953a36dc73737a8193f5315292ff048f228a2",
+      "input": "raw",
+      "preprocessing": "DICOM -> min-max uint8 -> resize 224 (INTER_AREA)",
+      "threshold": 0.41827818438410785,
+      "val_macro_f1": 0.7387777090805087,
+      "val_auprc": 0.6283039779889558,
+      "val_roc_auc": 0.8551114444767314,
+      "val_recall": 0.5631929046563193,
+      "val_specificity": 0.8992898644286637,
+      "test_macro_f1": 0.7437728940350616,
+      "test_auprc": 0.6602840429388789,
+      "test_roc_auc": 0.8581103036219634,
+      "test_recall": 0.6031042128603105,
+      "test_specificity": 0.8844415752098128,
+      "train_time_s": 1728.232337747,
+      "inference_ms_per_image": 4.9703112785000485,
+      "parameters": "24112513",
+      "source_run": "this notebook, Part 1",
+      "registered_utc": "2026-12-25T16:50:16+00:00"
+    },
+    {
+      "version": "A-10f1a4e8e6fb",
+      "key": "A",
+      "name": "A. Classical: HistGradientBoosting (hog + lbp + intensity + glcm)",
+      "pipeline": "A. Classical",
+      "stage": "challenger",
+      "artifact": "A_classical.joblib",
+      "sha256": "10f1a4e8e6fb998f45c92423542198308b8b95a48ef391f96a2e46d00c825ff6",
+      "input": "fixed (hand-crafted features)",
+      "preprocessing": "DICOM -> min-max uint8 -> resize 224 (INTER_AREA) -> quality check/fix (2 rounds) -> hog/lbp/intensity/glcm",
+      "threshold": 0.5486421510411391,
+      "val_macro_f1": 0.7297042609138612,
+      "val_auprc": 0.5495121155048083,
+      "val_roc_auc": 0.8231474708666917,
+      "val_recall": 0.6518847006651884,
+      "val_specificity": 0.841187863137508,
+      "test_macro_f1": 0.7001126889323087,
+      "test_auprc": 0.572417818553687,
+      "test_roc_auc": 0.8206023770431964,
+      "test_recall": 0.6208425720620843,
+      "test_specificity": 0.8173014848289218,
+      "train_time_s": 288.93230164399256,
+      "inference_ms_per_image": 16.250411576500483,
+      "parameters": "2086 features",
+      "source_run": "this notebook, Part 1",
+      "registered_utc": "2026-12-25T16:50:16+00:00"
+    },
+    {
+      "version": "B-c756c8fea6a3",
+      "key": "B",
+      "name": "B. CNN from scratch: Mini-DenseNet",
+      "pipeline": "B. CNN from scratch",
+      "stage": "champion",
+      "artifact": "B_final.keras",
+      "sha256": "c756c8fea6a374259a9110a4c3fd115130e6fb19c3d17a4d84e2dac20eac5018",
+      "input": "fixed",
+      "preprocessing": "DICOM -> min-max uint8 -> resize 224 (INTER_AREA) -> quality check/fix (2 rounds)",
+      "threshold": 0.6122026154398917,
+      "val_macro_f1": 0.7547310441783309,
+      "val_auprc": 0.6335209193647309,
+      "val_roc_auc": 0.8579313740786918,
+      "val_recall": 0.7184035476718403,
+      "val_specificity": 0.841187863137508,
+      "test_macro_f1": 0.744535485308315,
+      "test_auprc": 0.6456682223247183,
+      "test_roc_auc": 0.8533321690984386,
+      "test_recall": 0.6962305986696231,
+      "test_specificity": 0.8386055519690123,
+      "train_time_s": 2044.556903797,
+      "inference_ms_per_image": 1.603692079999746,
+      "parameters": "581201",
+      "source_run": "this notebook, Part 1",
+      "registered_utc": "2026-12-25T16:50:16+00:00"
+    },
+    {
+      "version": "C2-9619829420c4",
+      "key": "C2",
+      "name": "C. Transfer: ResNet-50, last block fine-tuned",
+      "pipeline": "C. Transfer learning",
+      "stage": "challenger",
+      "artifact": "C_stage2.keras",
+      "sha256": "9619829420c41d9157f86138cd6e47b72c728441c8df6defe9e3ac3b2c5014e6",
+      "input": "fixed",
+      "preprocessing": "DICOM -> min-max uint8 -> resize 224 (INTER_AREA) -> quality check/fix (2 rounds)",
+      "threshold": 0.4968358591198921,
+      "val_macro_f1": 0.736842017602271,
+      "val_auprc": 0.6363303809425834,
+      "val_roc_auc": 0.8602703410683383,
+      "val_recall": 0.6718403547671841,
+      "val_specificity": 0.8405422853453841,
+      "test_macro_f1": 0.7591005022230835,
+      "test_auprc": 0.6834324298956602,
+      "test_roc_auc": 0.8709001873750177,
+      "test_recall": 0.7317073170731707,
+      "test_specificity": 0.8405422853453841,
+      "train_time_s": 1500.6026866810007,
+      "inference_ms_per_image": 5.221783638499801,
+      "parameters": "23589761",
+      "source_run": "this notebook, Part 1",
+      "registered_utc": "2026-12-25T16:50:16+00:00"
+    }
+  ],
+  "all_model_files": [
+    {
+      "file": "A_classical.joblib",
+      "size (MB)": 4.547665,
+      "sha256": "10f1a4e8e6fb998f45c92423542198308b8b95a48ef391f96a2e46d00c825ff6"
+    },
+    {
+      "file": "BL_cnn.keras",
+      "size (MB)": 51.79529,
+      "sha256": "1d979fc6c0667619836653e180b3a9a1556ebb2112d2375d6d80110807f9bcca"
+    },
+    {
+      "file": "BL_cnn.weights.h5",
+      "size (MB)": 155.299936,
+      "sha256": "593eea92f36b6bd357d8aa67e6e0ee06126079bf63b18de26f45b17049a36e63"
+    },
+    {
+      "file": "BL_resnet50.keras",
+      "size (MB)": 97.126844,
+      "sha256": "6571ddbf4c7e16d9c16c5c06580953a36dc73737a8193f5315292ff048f228a2"
+    },
+    {
+      "file": "BL_resnet50.weights.h5",
+      "size (MB)": 101.154928,
+      "sha256": "aa5892edcbaf21269180b019552206a4d524bb91b23d3a038d83e6633e3a8a67"
+    },
+    {
+      "file": "B_basic_cnn.weights.h5",
+      "size (MB)": 1.389408,
+      "sha256": "16722019d7ef2854dc095c9834a6b4fe964bcd7816ff94b04ed6c46d65e4581c"
+    },
+    {
+      "file": "B_final.keras",
+      "size (MB)": 2.812778,
+      "sha256": "c756c8fea6a374259a9110a4c3fd115130e6fb19c3d17a4d84e2dac20eac5018"
+    },
+    {
+      "file": "B_mini_densenet.weights.h5",
+      "size (MB)": 7.3652,
+      "sha256": "865bcf4d92f6efd34d25d9118c632e2644d2b58f56f2758c55c4c1446a6efc7a"
+    },
+    {
+      "file": "B_vgg_cnn.weights.h5",
+      "size (MB)": 14.608648,
+      "sha256": "2fe422db2f699f250b3dfae03026cee85c2b6e47030d40e8cf44d77804a2c4cd"
+    },
+    {
+      "file": "C_stage1.keras",
+      "size (MB)": 95.031822,
+      "sha256": "4eac91c96d31cf8f2345fa5dbca335d5f4ee0fc1acb60a82fe8486917347c068"
+    },
+    {
+      "file": "C_stage1.weights.h5",
+      "size (MB)": 94.879296,
+      "sha256": "04cef120589dc6f877362ecefe2c8cb76cd65ff153b086593735d8bf0d4e4f06"
+    },
+    {
+      "file": "C_stage2.keras",
+      "size (MB)": 95.031802,
+      "sha256": "9619829420c41d9157f86138cd6e47b72c728441c8df6defe9e3ac3b2c5014e6"
+    },
+    {
+      "file": "C_stage2.weights.h5",
+      "size (MB)": 214.521408,
+      "sha256": "6ca7b491dec35506d861b31cb9c1de425c5fa4add2f753f6fdf66893ab5223c3"
+    }
+  ]
+}

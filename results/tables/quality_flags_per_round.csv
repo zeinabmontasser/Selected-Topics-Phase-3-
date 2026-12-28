@@ -1,0 +1,7 @@
+,before,after round 1,after round 2
+too_dark,116,17,16
+too_bright,80,45,0
+low_contrast,350,0,0
+blurry,1,0,0
+noisy,429,135,47
+any flag,963,195,61

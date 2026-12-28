@@ -1,0 +1,20 @@
+{
+  "baseline to beat": "Usman et al. frozen ResNet-50 (+ augmentation)",
+  "best network in Pipeline B": "Mini-DenseNet",
+  "test macro F1 (A / B / C / baseline)": "0.700 / 0.745 / 0.759 / 0.744",
+  "test ROC-AUC (A / B / C / baseline)": "0.821 / 0.853 / 0.871 / 0.858",
+  "champion (validation rule)": "B. CNN from scratch: Mini-DenseNet",
+  "served model": "B. CNN from scratch: Mini-DenseNet (B-c756c8fea6a3)",
+  "reproducibility test": "16/16 pass",
+  "train/serve consistency": "PASS",
+  "data integrity checks": "PASS",
+  "windows with a data-drift alert": "W2, W3, W5",
+  "windows with a prediction-drift alert": "W2, W3, W4, W5",
+  "windows with a performance alert": "W3",
+  "SHAP: most important feature family": "Edges and shapes (HOG) (62% of total |SHAP|)",
+  "chance level for energy in box / pointing": "0.121",
+  "A. Classical (SHAP map): energy in box / pointing": "0.215 / 0.416",
+  "B. Mini-DenseNet from scratch (Grad-CAM): energy in box / pointing": "0.167 / 0.401",
+  "C. ResNet-50 Stage 2, fine-tuned (Grad-CAM): energy in box / pointing": "0.252 / 0.499",
+  "Baseline frozen ResNet-50 (Grad-CAM): energy in box / pointing": "0.173 / 0.353"
+}

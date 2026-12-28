@@ -1,0 +1,9 @@
+.git
+.dvc
+.github
+data
+results
+notebooks
+samples
+logs
+*.weights.h5

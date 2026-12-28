@@ -1,0 +1,3 @@
+view_position,Baseline to beat: Usman et al. frozen ResNet-50 (+ augmentation) [14],A. Classical: HistGradientBoosting,B. CNN from scratch: Mini-DenseNet,"C. Transfer, Stage 1: ResNet-50 (frozen)","C. Transfer, Stage 2: ResNet-50 (fine-tuned)",Baseline (other model): Usman et al. CNN from scratch [14]
+AP,0.2710084033613445,0.3634453781512605,0.2930672268907563,0.32983193277310924,0.27941176470588236,0.3172268907563025
+PA,0.09541984732824428,0.10305343511450382,0.10305343511450382,0.11068702290076336,0.09732824427480916,0.09923664122137404

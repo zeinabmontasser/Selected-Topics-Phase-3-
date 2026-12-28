@@ -1,0 +1,4 @@
+,Model 1,Model 2,"1 right, 2 wrong","1 wrong, 2 right",McNemar p,significant (p < 0.05)
+0,A. Classical: HistGradientBoosting,B. CNN from scratch: Mini-DenseNet,97,164,4.402038910988803e-05,True
+1,A. Classical: HistGradientBoosting,"C. Transfer, Stage 2: ResNet-50 (fine-tuned)",81,167,6.757384157574526e-08,True
+2,B. CNN from scratch: Mini-DenseNet,"C. Transfer, Stage 2: ResNet-50 (fine-tuned)",103,122,0.23013934044341314,False

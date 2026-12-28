@@ -1,0 +1,5 @@
+Model,Δ macro F1 [95% CI],Δ ROC-AUC [95% CI],Δ AUPRC [95% CI],"model right, baseline wrong","model wrong, baseline right",McNemar p,beats baseline (macro F1 CI > 0 and p < 0.05)
+A. Classical: HistGradientBoosting,"-0.044 [-0.064, -0.024]","-0.038 [-0.052, -0.023]","-0.088 [-0.122, -0.054]",81,177,3.3300323823652785e-09,False
+B. CNN from scratch: Mini-DenseNet,"+0.001 [-0.020, +0.022]","-0.005 [-0.018, +0.009]","-0.015 [-0.045, +0.018]",109,138,0.07481491912918098,False
+"C. Transfer, Stage 1: ResNet-50 (frozen)","-0.019 [-0.035, -0.003]","-0.009 [-0.015, -0.003]","-0.029 [-0.049, -0.005]",57,129,1.9298313951209005e-07,False
+"C. Transfer, Stage 2: ResNet-50 (fine-tuned)","+0.015 [-0.001, +0.031]","+0.013 [+0.006, +0.020]","+0.023 [+0.005, +0.042]",77,87,0.48219166095493826,False

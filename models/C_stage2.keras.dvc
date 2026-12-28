@@ -1,0 +1,5 @@
+outs:
+- md5: 5f2948cbbf632245f9a1920f94dad503
+  size: 95031802
+  hash: md5
+  path: C_stage2.keras

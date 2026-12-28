@@ -1,0 +1,51 @@
+feature,type,mean |SHAP|,"corr(value, SHAP)",a high value pushes
+"Coarse texture: homogeneity, distance 3, 90°",Coarse texture (GLCM),0.19621134635493337,0.8829087821347614,toward pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.11172437004367235,-0.6906538430467212,away from pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.10790981862254999,-0.6498818258233633,away from pneumonia
+"Coarse texture: homogeneity, distance 3, 45°",Coarse texture (GLCM),0.08972549855021288,0.7772284582031518,toward pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.08745591425676129,-0.6065866374671244,away from pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.08362198329856332,-0.6688220965803799,away from pneumonia
+"Texture code 3, lower left",Fine texture (LBP),0.06304394385258347,0.8030793606871554,toward pneumonia
+"Edges, upper centre, angle 160-180°",Edges and shapes (HOG),0.056759650756214516,-0.7320918638171109,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.05639872924614001,-0.6522422070782775,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.05302590524555645,-0.79908672582362,away from pneumonia
+"Edges, middle right, angle 160-180°",Edges and shapes (HOG),0.04935798807832623,-0.6626386545856585,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.0488412109862323,-0.6716553281190589,away from pneumonia
+"Texture code 4, lower left",Fine texture (LBP),0.04844009047799735,-0.7513032598675444,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.044643691564446225,-0.6192733015694779,away from pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.04169778598752109,-0.5075264378224862,away from pneumonia
+"Edges, middle left, angle 0-20°",Edges and shapes (HOG),0.03559628912446002,-0.6086758680647019,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.02757381592686225,-0.7396801948632643,away from pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.02714605419762396,-0.6826513165145649,away from pneumonia
+"Edges, lower centre, angle 80-100°",Edges and shapes (HOG),0.026848829670796506,-0.7358411562435587,away from pneumonia
+"Pixels of gray level 64-79, lower left",Brightness (intensity),0.025442495753202427,-0.7740581746637328,away from pneumonia
+"Texture code 6, lower right",Fine texture (LBP),0.02532363719007179,0.6244369847982728,toward pneumonia
+"Edges, centre of the image, angle 100-120°",Edges and shapes (HOG),0.025113283830988247,0.7832925713120655,toward pneumonia
+"Edges, upper centre, angle 120-140°",Edges and shapes (HOG),0.025018428888436337,-0.7296159083691109,away from pneumonia
+"Texture code 0, whole image",Fine texture (LBP),0.024506625407952037,0.7429972768587294,toward pneumonia
+"Edges, upper centre, angle 0-20°",Edges and shapes (HOG),0.02358201316104153,-0.6701034552129125,away from pneumonia
+"Pixels of gray level 16-23, whole image",Brightness (intensity),0.022807129077537878,0.3386008000863638,toward pneumonia
+"Edges, middle left, angle 20-40°",Edges and shapes (HOG),0.0225309180674906,-0.6076118424884932,away from pneumonia
+"Texture code 0, upper right",Fine texture (LBP),0.021653203403727055,0.5266105855196459,toward pneumonia
+"Texture code 8, upper left",Fine texture (LBP),0.021418250219402284,0.2920979968649342,toward pneumonia
+"Texture code 0, lower right",Fine texture (LBP),0.020212061470351768,0.7242331498994754,toward pneumonia
+"Texture code 9, lower right",Fine texture (LBP),0.020021747224330685,-0.7121005210434653,away from pneumonia
+"Pixels of gray level 160-175, upper left",Brightness (intensity),0.019966490072388415,-0.43817775672099135,away from pneumonia
+"Edges, centre of the image, angle 80-100°",Edges and shapes (HOG),0.019741074377010507,-0.6325809932324049,away from pneumonia
+"Edges, centre of the image, angle 0-20°",Edges and shapes (HOG),0.01954564341914769,-0.5824760982067705,away from pneumonia
+"Coarse texture: correlation, distance 3, 90°",Coarse texture (GLCM),0.019274912021442193,0.5408446352745193,toward pneumonia
+"Edges, middle right, angle 140-160°",Edges and shapes (HOG),0.019194148765537624,-0.48881054046066336,away from pneumonia
+"Edges, centre of the image, angle 80-100°",Edges and shapes (HOG),0.018777227119400507,0.49929322909534546,toward pneumonia
+"Edges, centre of the image, angle 80-100°",Edges and shapes (HOG),0.018658158088190633,0.6739755778584958,toward pneumonia
+"Edges, upper centre, angle 20-40°",Edges and shapes (HOG),0.01834036586563854,-0.4510771659348806,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.017707138426797112,-0.5809443321361554,away from pneumonia
+"Texture code 4, upper left",Fine texture (LBP),0.01767081782544443,-0.6675890639306756,away from pneumonia
+"Edges, centre of the image, angle 160-180°",Edges and shapes (HOG),0.017337099876491482,-0.6650257636373351,away from pneumonia
+"Edges, lower left, angle 0-20°",Edges and shapes (HOG),0.01731244362818263,0.5391493486142487,toward pneumonia
+"Edges, centre of the image, angle 20-40°",Edges and shapes (HOG),0.016964917506334585,-0.4375893860197572,away from pneumonia
+"Edges, upper left, angle 60-80°",Edges and shapes (HOG),0.016945789383475088,-0.5946630406617414,away from pneumonia
+"Edges, centre of the image, angle 20-40°",Edges and shapes (HOG),0.01683304327586302,-0.6448420184808606,away from pneumonia
+"Coarse texture: dissimilarity, distance 3, 90°",Coarse texture (GLCM),0.016817108559556693,-0.6296981088266216,away from pneumonia
+"Coarse texture: homogeneity, distance 3, 135°",Coarse texture (GLCM),0.01664796047676844,0.5742242571671384,toward pneumonia
+"Edges, lower centre, angle 40-60°",Edges and shapes (HOG),0.016480678390017676,0.5451951474713467,toward pneumonia
+"Edges, centre of the image, angle 60-80°",Edges and shapes (HOG),0.016456005978857713,0.6383633589063309,toward pneumonia

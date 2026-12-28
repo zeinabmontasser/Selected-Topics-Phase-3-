@@ -1,0 +1,17 @@
+model,metric,logged in Phase 12,recomputed now,abs diff,pass
+Baseline [14]: Usman et al. frozen ResNet-50 (+ augmentation),Threshold (from val),0.4182781843841078,0.41827818438410785,5.551115123125783e-17,True
+Baseline [14]: Usman et al. frozen ResNet-50 (+ augmentation),Macro F1,0.7437728940350616,0.7437728940350616,0.0,True
+Baseline [14]: Usman et al. frozen ResNet-50 (+ augmentation),ROC-AUC,0.8581103036219634,0.8581103036219634,0.0,True
+Baseline [14]: Usman et al. frozen ResNet-50 (+ augmentation),AUPRC,0.6602840429388789,0.6602840429388789,0.0,True
+A. Classical: HistGradientBoosting (hog + lbp + intensity + glcm),Threshold (from val),0.5486421510411391,0.5486421510411391,0.0,True
+A. Classical: HistGradientBoosting (hog + lbp + intensity + glcm),Macro F1,0.7001126889323087,0.7001126889323087,0.0,True
+A. Classical: HistGradientBoosting (hog + lbp + intensity + glcm),ROC-AUC,0.8206023770431964,0.8206023770431964,0.0,True
+A. Classical: HistGradientBoosting (hog + lbp + intensity + glcm),AUPRC,0.572417818553687,0.572417818553687,0.0,True
+B. CNN from scratch: Mini-DenseNet,Threshold (from val),0.6122026154398917,0.6122026154398917,0.0,True
+B. CNN from scratch: Mini-DenseNet,Macro F1,0.744535485308315,0.744535485308315,0.0,True
+B. CNN from scratch: Mini-DenseNet,ROC-AUC,0.8533321690984386,0.8533321690984386,0.0,True
+B. CNN from scratch: Mini-DenseNet,AUPRC,0.6456682223247183,0.6456682223247183,0.0,True
+"C. Transfer: ResNet-50, last block fine-tuned",Threshold (from val),0.4968358591198921,0.4968358591198921,0.0,True
+"C. Transfer: ResNet-50, last block fine-tuned",Macro F1,0.7591005022230835,0.7591005022230835,0.0,True
+"C. Transfer: ResNet-50, last block fine-tuned",ROC-AUC,0.8709001873750177,0.8709001873750177,0.0,True
+"C. Transfer: ResNet-50, last block fine-tuned",AUPRC,0.6834324298956602,0.6834324298956602,0.0,True

@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "file": "split_rsna_20k.csv",
+      "size (MB)": 1.603719,
+      "sha256": "4de6ce0cdf102063c855df79b927de62d8f70dfd22c965c9b8bec5af912a2d06",
+      "hash time (s)": 0.0055584759975317866
+    },
+    {
+      "file": "working_set_20k.csv",
+      "size (MB)": 2.59869,
+      "sha256": "9565c66b1fb554c0d5a9d6b8f88de3b3ee8af7f35d34cbe9f4f8d70b1571c557",
+      "hash time (s)": 0.007486399001209065
+    },
+    {
+      "file": "image_quality.csv",
+      "size (MB)": 4.719133,
+      "sha256": "cde80fc4ed8b244386ddc27c82d5b38a7223b6171b1c2305d66cc045a24c7864",
+      "hash time (s)": 0.013016095999773825
+    },
+    {
+      "file": "dicom_headers_all.csv",
+      "size (MB)": 2.187535,
+      "sha256": "ebf5c89eccb6ef0ff829ddf18787e90e780c4140afda421484f22df06def04f6",
+      "hash time (s)": 0.005798965001304168
+    },
+    {
+      "file": "handcrafted_features.npz",
+      "size (MB)": 166.880988,
+      "sha256": "dff5582fdbc0ab2ce6f947d2bfaff2fc866c30b1b0c62a2db45439dd3cd6968b",
+      "hash time (s)": 0.4764595130000089
+    },
+    {
+      "file": "images_raw_224.npy",
+      "size (MB)": 1003.520128,
+      "sha256": "55373c06d94fe71ca51e5cca9a6a874462433d16e8b137759237d458f6b39ff5",
+      "hash time (s)": 2.6709297160014103
+    },
+    {
+      "file": "images_fixed_224.npy",
+      "size (MB)": 1003.520128,
+      "sha256": "1986f592a53f643ca9cd09e400ce634b92fa6752a7d00532c2653d713725a915",
+      "hash time (s)": 2.669162481000967
+    }
+  ],
+  "split_patient_id_hashes": {
+    "train": "d1929e0963d17f6e4fd9d57ee816b79424a0e074f2b258061e616a2a3843baf7",
+    "val": "240df8216af060bef4a323c001e43df565fb2d5220aa1a29e050252e0331c1b2",
+    "test": "1eeb32d7d6977a66192f164e5811186511433a25bdc1fd82c3333797613e9a71"
+  },
+  "checks": {
+    "no patient in two splits": true,
+    "split sizes 16000/2000/2000": true,
+    "pneumonia rate equal across splits (\u00b11 pt)": true,
+    "every image index exists in the caches": true,
+    "features cover every image": true
+  },
+  "split_summary": [
+    {
+      "split": "train",
+      "images": 16000,
+      "pneumonia_rate": 0.22525,
+      "AP_share": 0.455
+    },
+    {
+      "split": "val",
+      "images": 2000,
+      "pneumonia_rate": 0.2255,
+      "AP_share": 0.4545
+    },
+    {
+      "split": "test",
+      "images": 2000,
+      "pneumonia_rate": 0.2255,
+      "AP_share": 0.476
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+outs:
+- md5: 2d71ee3b34f93fe2cd2af19ce4fbfaab
+  size: 2812778
+  hash: md5
+  path: B_final.keras
